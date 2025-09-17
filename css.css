@@ -1,0 +1,71 @@
+body {
+    background-color:rgb(255, 221, 205);
+    display: flex;
+    justify-content: center;
+    padding: 30px;
+    
+
+}
+.box{
+    padding: 10px;
+    background-color: white;
+    border-radius: 20px;
+    width: 50%;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+.img-box{
+    display: flex;
+    overflow: hidden;  
+    justify-content: center;
+    padding: 10px 10px 0 10px;
+}
+img{
+    width:100% ;
+    border-radius: 20px;
+}
+h2{
+    color: darkred;
+}
+.text{
+    padding: 0px 10px 10px 10px ;
+}
+table{
+    color: darkred;
+}
+td{
+    padding: 5px;
+}
+h3{
+    padding-left: 10px;
+    padding-top: 10px;
+    color:darkmagenta ;
+}
+.prepa{
+    background-color: rgba(172, 7, 103, 0.1);
+    border-radius: 10px;
+
+
+}
+ul{
+    padding-bottom: 10px;
+}
+ol{
+    padding-right: 10px;
+}
+hr{
+    opacity: 30%;
+}
+ul li::marker{
+    color: darkred;
+}
+ol li::marker{
+    color: darkred;
+}
+.tab{
+  display: flex;
+  justify-content: space-between; 
+  padding-left: 20px;
+  padding-right: 20px;
+
+}
